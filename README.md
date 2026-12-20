@@ -126,8 +126,8 @@ Features:
 
 ```text
 .
-├── .vscode/
-├── cmake/
-├── docs/
-└── projects/
+├── .vscode/     CMake kits, deploy and run tasks, remote debugging on the Raspberry Pi
+├── cmake/       CMake toolchain file for cross-compiling to Raspberry Pi (armhf)
+├── docs/        setup guides and development notes
+└── projects/    Raspberry Pi projects
 ```
